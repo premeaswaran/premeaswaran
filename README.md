@@ -3,7 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=flat)](https://linkedin.com/in/prem-easwaran) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white&style=flat)](https://stackoverflow.com/users/8809099/prem-kumar-easwaran)
 
 **About me**
-- Senior BackEnd Engineer at ThoughtWorks
+- Senior BackEnd Engineer at PayPal
 - Built <a href="https://pointingpro.com/" target="_blank">PointingPro</a> Planning Poker tool
 - Java, Springboot, Flutter are my primary skills
 
